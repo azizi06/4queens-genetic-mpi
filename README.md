@@ -85,7 +85,7 @@ Le fichier contient des tests unitaires (`assert`) pour la probabilité, le calc
 
 ## 📄 Rapport
 
-Le rapport complet du projet est disponible dans [`docs/rapport.pdf`](docs/rapport.pdf).
+Le rapport complet du projet est disponible.
 
 ## 👤 Auteur
 
